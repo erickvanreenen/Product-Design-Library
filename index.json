@@ -833,6 +833,208 @@
    "updated": "2026-10-22"
   },
   {
+   "id": "00-governance/consent-form",
+   "file": "00-governance/skills/consent-form.md",
+   "slug": "consent-form",
+   "stage": "00-governance",
+   "order": 6,
+   "step": null,
+   "name": "Write an information sheet and consent form",
+   "summary": "A plain-language information sheet and a set of separate consent items, so that participants know exactly what they agree to.",
+   "fires_when": "Participants are about to be invited and the consent form predates an AI notetaker, a new recording tool or new observers; \"consent form for user research\", \"participant information sheet\", \"AI notetaker consent\", \"verbal consent script\", \"easy read consent\".",
+   "inputs": [
+    "the study's purpose",
+    "who runs it",
+    "format",
+    "length",
+    "observers",
+    "recording and transcription tools",
+    "storage and retention set by the privacy lead"
+   ],
+   "output": "work/consent.md",
+   "steps": [
+    "Confirm the recording and AI transcription tools, who will observe, and the storage and retention the privacy lead has set.",
+    "Write the information sheet in plain words: who is doing the research and why, what happens, how long it takes, what data is collected, who observes, how recordings are used, where data is stored and for how long, how to withdraw and what happens to the data then, and who to contact.",
+    "Name AI transcription in its own paragraph: the tool, what it records, where transcripts go, and that the person can decline it and still take part.",
+    "Write consent items as separate ticks: take part; audio or video recording; AI transcription; observers; anonymous quotes in reports.",
+    "Write a remote and verbal script. The moderator reads each item aloud, the participant answers each one, the moderator logs the answer and the time, and consent is confirmed again when recording starts.",
+    "Add accessible versions: easy read, large print and a screen reader friendly text. Describe who may consent for a child or for someone who needs support.",
+    "Flag any special category data the study might collect, and list the questions for the privacy lead."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-consent-form"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "00-governance/research-data-plan",
+   "file": "00-governance/skills/research-data-plan.md",
+   "slug": "research-data-plan",
+   "stage": "00-governance",
+   "order": 7,
+   "step": null,
+   "name": "Write a research data handling plan",
+   "summary": "A plan that lists each type of data a study collects, where it lives, who can see it, and when it is deleted.",
+   "fires_when": "Recordings or transcripts sit in personal drives, nobody knows when data is deleted, or a study is about to start; \"research data plan\", \"where do recordings live\", \"when do we delete transcripts\", \"data handling for this study\", \"anonymise before pasting\".",
+   "inputs": [
+    "the study format",
+    "the tools for recording",
+    "transcription",
+    "notes and storage",
+    "who works on the data",
+    "the approved storage and retention rules the privacy lead has set"
+   ],
+   "output": "work/data-plan.md",
+   "steps": [
+    "Confirm which tools touch the data, who on the team needs access to what, and what retention the privacy lead has set.",
+    "Build the inventory with one row per data type: contact details, screener answers, consent records, recordings, transcripts, notes and synthesis outputs. For each row, record why it is needed, where it lives, who can access it, and the deletion date.",
+    "Apply the minimum test to every row. If the study does not need a data item to answer a research question, do not collect it.",
+    "Name approved storage only. Personal drives and personal accounts are not approved. Contact details are deleted after the study.",
+    "Write the steps for anonymising before anything reaches an AI tool: replace names with ids, remove contact details, employers, faces, voices and identifying detail. Keep the key that links ids to people in approved storage.",
+    "Flag any special category data the study might collect, such as health, ethnic origin, religion, sexual orientation or biometrics. Send each flag to the privacy lead as a question.",
+    "Link each recording to its consent item, set the withdrawal route (which data is deleted), and open a deletion log."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-data-handling-plan"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "00-governance/evidence-trace-audit",
+   "file": "00-governance/skills/evidence-trace-audit.md",
+   "slug": "evidence-trace-audit",
+   "stage": "00-governance",
+   "order": 8,
+   "step": null,
+   "name": "Trace every claim in a draft to its evidence",
+   "summary": "An audit that lists each claim in a finished draft, links it to the evidence behind it, and flags what cannot be traced, with one fix per flag.",
+   "fires_when": "A deck, report or insight list is about to be shared and nobody has checked where each claim came from; \"check the evidence\", \"trace these claims\", \"is this deck backed up\", \"audit the quotes before the readout\".",
+   "inputs": [
+    "the draft deck",
+    "report or insight list including captions and chart labels",
+    "the evidence files: transcripts or debriefs",
+    "codebook",
+    "findings",
+    "survey analysis",
+    "data rows"
+   ],
+   "output": "work/evidence-trace.md",
+   "steps": [
+    "Confirm which files count as the source of evidence, the minimum number of participants that may back a word such as \"most\" or a theme, and who applies the fixes.",
+    "Split the draft into single claims, one statement per row, including chart labels, captions and speaker notes.",
+    "Trace each claim to its evidence: a quote with participant id and timestamp, a session, a data row or an analysis artefact. Mark it traced, partly traced or untraced.",
+    "Check every quotation against the transcript. Flag any paraphrase in quotation marks, any two quotes merged into one, and any quote cut so that it means something else.",
+    "Flag thin evidence: \"users\", \"most\", \"everyone\", or a theme backed by fewer participants than the minimum from step 1. Rewrite each with its count, \"[n] of [N] participants\".",
+    "Flag synthetic or AI-written content presented as user data, including persona quotes, generated \"user feedback\" and themes with no source. Remove such content from the findings.",
+    "Write one fix per flagged claim: add evidence, soften to the count, mark as a hypothesis, or cut it. Claude does not supply missing evidence."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-evidence-trace-audit"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "00-governance/research-action-tracker",
+   "file": "00-governance/skills/research-action-tracker.md",
+   "slug": "research-action-tracker",
+   "stage": "00-governance",
+   "order": 9,
+   "step": null,
+   "name": "Track what each research recommendation changed",
+   "summary": "A tracker that records, for each recommendation, the owner's decision, the planned follow-up, and whether a change was confirmed.",
+   "fires_when": "A readout has ended and nobody is recording what happens next, or someone asks \"what did the last study change?\"; \"research action tracker\", \"track recommendations\", \"did we act on the findings\", \"follow up on the study\".",
+   "inputs": [
+    "the recommendations from the readout with the insights",
+    "quotes and counts they rest on",
+    "the owners and any decisions already made",
+    "the follow-up dates"
+   ],
+   "output": "work/decisions.md",
+   "steps": [
+    "Confirm which readout the recommendations come from, who owns each one, and how a change would be recognised (release notes, the next study, or a metric the team already collects).",
+    "Create one row per recommendation: the recommendation in one line, the linked evidence (insight, quote with participant id, count) and the owner.",
+    "Record the owner's decision as they gave it: do, park until a stated date or trigger, or reject with the reason in their words. Where no decision exists, write \"[awaiting decision]\".",
+    "Add three dates to each row: decided, planned and follow-up check. A row with no follow-up date is a row nobody will revisit.",
+    "At each follow-up date, record whether the change shipped, what changed in the product, and how the team knows. Without confirmation from a person or a source provided, the cell reads \"[not checked]\".",
+    "Write a status summary: counts of decided, shipped, parked, rejected and awaiting. Keep rejected rows with their reasons, because they show what the team chose not to do."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-action-tracker"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "00-governance/research-repository-entry",
+   "file": "00-governance/skills/research-repository-entry.md",
+   "slug": "research-repository-entry",
+   "stage": "00-governance",
+   "order": 10,
+   "step": null,
+   "name": "File study findings as linked repository entries",
+   "summary": "Entries at four levels (experiment, fact, insight, recommendation), each linked to the level below, so that every conclusion can be traced to what was observed.",
+   "fires_when": "A study has ended and its findings would otherwise stay in a slide deck; \"repository entry\", \"file these findings\", \"research repository\", \"atomic research notes\", \"make these findings findable next year\".",
+   "inputs": [
+    "the study's method",
+    "dates",
+    "product version",
+    "sample and limits from the research plan",
+    "the findings",
+    "insights and recommendations with their quotes",
+    "participant ids and counts",
+    "the team's tag list",
+    "the location of the source study and data"
+   ],
+   "output": "work/repository-entries.md",
+   "steps": [
+    "Confirm where the entries will live (document library or insight database), which tag list is used, and when the entries should be checked for staleness.",
+    "Write the experiment entry first: method, dates, product version, sample, conditions, limits, and links to the source study and to the approved data store.",
+    "Write fact entries: what was observed, with no interpretation, the count as \"[n] of [N] participants\", and one anonymised quote. Each fact is one entry. A fact from one participant is marked single-voice.",
+    "Write insight entries, each linked to one or more facts. An insight with no fact beneath it is not filed. Send it back for analysis, or mark it as a hypothesis.",
+    "Write recommendation entries linked to insights, with the status from the research action tracker if one exists.",
+    "Tag each entry from the team's list only. If nothing fits, propose a new tag for the taxonomy owner instead of inventing one.",
+    "Set the review date on each entry."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-repository-entry"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "00-governance/tagging-taxonomy",
+   "file": "00-governance/skills/tagging-taxonomy.md",
+   "slug": "tagging-taxonomy",
+   "stage": "00-governance",
+   "order": 11,
+   "step": null,
+   "name": "Design a research tagging taxonomy",
+   "summary": "A short set of broad tags, each with a definition, with rules for adding tags, a named owner, and a check that people can find things with the labels.",
+   "fires_when": "The research repository has too many tags, search has stopped working, or a repository is being set up; \"tagging taxonomy\", \"too many tags\", \"how should we tag research\", \"tag list for the repository\", \"nobody can find anything\".",
+   "inputs": [
+    "the current tag list with usage counts if available",
+    "a few real search requests from the people who search",
+    "the name of the person who would own the taxonomy"
+   ],
+   "output": "work/tagging-taxonomy.md",
+   "steps": [
+    "Confirm which facets matter to the people who search, for example journey stage, product area, user group or method, who owns the taxonomy, and how often it is reviewed.",
+    "Audit the current tags. Note duplicates, synonyms, spelling variants, one-use tags, and tags that describe a study rather than a finding. Produce a merge list: old tag, new tag, reason.",
+    "Draft a short set of broad tags for each facet. Each has a one-line definition, an example of an entry it fits, and a \"not this\" note where two tags sit close together. Start broad, and split a tag only when search shows a real need.",
+    "Write the rules for adding a tag: who may propose one, the test (would someone search for it, and does an existing tag already cover it), who approves, and where proposals wait.",
+    "Plan a label check: a card sort on the tag names, or a tree test on the structure, run with colleagues who search. Record which labels held, which were confused, and what to rename.",
+    "Set the owner, the review cadence, and a retirement rule: a tag unused for a period you set is proposed for retirement, never deleted without a decision."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-tagging-taxonomy"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
    "id": "01-research/research-plan",
    "file": "01-research/skills/research-plan.md",
    "slug": "research-plan",
@@ -1128,6 +1330,460 @@
    "updated": "2026-10-22"
   },
   {
+   "id": "01-research/recruitment-brief",
+   "file": "01-research/skills/recruitment-brief.md",
+   "slug": "recruitment-brief",
+   "stage": "01-research",
+   "order": 10,
+   "step": null,
+   "name": "Write a participant recruitment brief",
+   "summary": "A brief that states who to recruit in behaviour terms, who would waste a slot, which channels to use, and who owns the bookings.",
+   "fires_when": "Sessions are coming up and nobody owns booking real participants; \"who do we recruit\", \"write a recruitment brief\", \"book participants for next week\", \"brief the recruitment agency\", \"no-shows keep breaking sessions\".",
+   "inputs": [
+    "the research plan or research questions",
+    "method",
+    "session format and dates",
+    "the groups the team wants to hear from in its own words",
+    "any channel already available"
+   ],
+   "output": "work/01-research.md#recruitment",
+   "steps": [
+    "Confirm three things: the decision the study informs, the fixed format and dates, and the named person who owns recruiting.",
+    "Set out the session facts: dates, times, length, remote or in person, and the number of participants.",
+    "Turn each group into criteria about what people did recently (\"did X in the last [period]\"), not about who they are. Add a column for who would waste a slot, such as people who work in the field, took part in research recently, or know the team.",
+    "Set a quota for each group. State that disabled people and people with limited digital skills are welcome, because recruiters often exclude them by default.",
+    "List channels in order, each with a named owner and any sign-off needed. Using a customer list needs a named sign-off.",
+    "Build a booking tracker keyed by participant id and slot, with status (invited, confirmed, attended, no-show). Set the number of extra people to book as a no-show buffer.",
+    "List fraud checks for booking and for the start of each session: screener answers that do not match what the person says, generic answers, and cameras avoided where video was agreed. A mismatch goes to the owner for review. Nobody is labelled.",
+    "Draft the invitation and confirmation messages for the owner to send."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-recruitment-brief"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/participant-screener",
+   "file": "01-research/skills/participant-screener.md",
+   "slug": "participant-screener",
+   "stage": "01-research",
+   "order": 11,
+   "step": null,
+   "name": "Write a participant screener and answer key",
+   "summary": "A short screener that finds the people the study needs by asking about recent behaviour, with a hidden answer key that a person reviews.",
+   "fires_when": "A screener reads like a quiz with the right answers showing, last round's participants were not who they said, or the team asks for \"screener questions\", \"screen for the right users\" or \"a screener answer key\".",
+   "inputs": [
+    "the recruitment brief or the criteria",
+    "quotas and disqualifiers",
+    "last round's screener and any answers that did not match the session"
+   ],
+   "output": "work/01-research.md#screener",
+   "steps": [
+    "Confirm the behaviour that defines a fit, the quotas that matter, and the form tool that will host the screener.",
+    "Write behaviour and recency questions first. \"Describe the last time you did X\" works better than \"Would you consider X?\" Use frequency ranges, not yes or no.",
+    "Hide each qualifying answer among realistic options. Include one decoy that no real target would pick.",
+    "Add one or two open questions that the person answers in their own words. These show both real fit and invented answers.",
+    "Set disqualifiers: works in research, design or for a competitor; took part in a study within a period you set; knows the team. Ask about protected characteristics only if the brief needs them and the privacy lead agrees.",
+    "Write the quota logic for each group and a stop rule for when a quota is full. Keep the screener under ten questions, because each extra question loses real candidates.",
+    "Write the answer key. For each question, state which answers fit the brief and why. Each criterion reads \"fits\", \"does not fit\" or \"check in person\", never a total score."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-participant-screener"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/participant-incentives",
+   "file": "01-research/skills/participant-incentives.md",
+   "slug": "participant-incentives",
+   "stage": "01-research",
+   "order": 12,
+   "step": null,
+   "name": "Write a participant incentive plan",
+   "summary": "A plan that sets out what each study type receives, how and when it is paid, and the rules for sessions that do not go to plan.",
+   "fires_when": "The team has promised participants a thank-you and needs to agree how, when and whether it is paid; \"participant incentives\", \"how much do we pay participants\", \"incentive plan\", \"no-show payment rules\", \"can finance pay participants\".",
+   "inputs": [
+    "the study types the team runs and the time each asks of a participant",
+    "the payment options finance allows",
+    "any existing incentive rule"
+   ],
+   "output": "work/01-research.md#incentives",
+   "steps": [
+    "Confirm which study types are in scope, which payment options finance allows, and who owns the budget.",
+    "Build a table with one row per study type (interview, moderated test, unmoderated test, diary study, contextual visit, survey). Record the time asked, the incentive type, and the amount, left as `[set by: budget owner]`.",
+    "State the fairness rule you apply, such as the same incentive for the same time asked, whatever the participant's role.",
+    "Set the payment method and timing: who pays, how (from the options finance allows), and when (at the end of the session, within a set period, or at milestones for a diary study).",
+    "Decide in advance the rules for no-shows, late cancellations, early exits and technical failures. Agree these before the first session. Paying people who leave early is the first default to discuss.",
+    "Write questions for finance and a qualified adviser: tax treatment, gift rules, records needed, payments abroad, and people who cannot accept a payment.",
+    "Draft the invitation wording describing the thank-you and when it arrives, with the amount left blank."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-incentive-plan"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/participant-database",
+   "file": "01-research/skills/participant-database.md",
+   "slug": "participant-database",
+   "stage": "01-research",
+   "order": 13,
+   "step": null,
+   "name": "Plan a participant database",
+   "summary": "A short plan for keeping people who agreed to be contacted again, with limits on how often each person is contacted and a clear way to opt out.",
+   "fires_when": "The team keeps recruiting the same few people from a spreadsheet nobody owns, or a list of past participants is growing; \"participant database\", \"participant panel\", \"who can we contact again\", \"recontact rules\", \"stop using the same five customers\".",
+   "inputs": [
+    "how past participants are stored today (column names only",
+    "not the rows)",
+    "who can open the list",
+    "any recontact wording in use",
+    "the privacy lead's rules"
+   ],
+   "output": "work/participant-database.md",
+   "steps": [
+    "Confirm what the panel is for, who owns it by name, and what the privacy lead has said about consent to be contacted again.",
+    "Write the purpose in one line: the panel exists to recruit real people for future studies, and for nothing else.",
+    "Set the minimum fields: participant id, contact route, consent to recontact (date and wording version), behaviours relevant to recruiting, last contacted, studies taken part in, and opt-out status. Every extra field needs a written reason. Refuse fields that judge a person, such as quality, articulateness, ratings, sentiment or reliability.",
+    "Record consent to be contacted again separately from consent to a study, with its date. Set the renewal period with the privacy lead.",
+    "Set contact limits: a maximum number of invitations per period, a rest period after taking part, and a share of new people in each round. These numbers are yours to set.",
+    "Write one opt-out route, honoured within a set period, and name the roles that may see or edit the list.",
+    "Define the contact log for each study: date, study, participant id, and whether the person was invited or took part. Do not record how a participant performed."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-participant-database"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/synthetic-user-check",
+   "file": "01-research/skills/synthetic-user-check.md",
+   "slug": "synthetic-user-check",
+   "stage": "01-research",
+   "order": 14,
+   "step": null,
+   "name": "Check synthetic user answers against real evidence",
+   "summary": "Tests each claim in synthetic user output against real evidence, and separates what may become a hypothesis from what must be rejected as a finding.",
+   "fires_when": "Someone says \"just ask the AI personas\", or pastes synthetic interview answers, simulated users or AI \"user feedback\" into a deck or report; \"check these persona answers\", \"can we use synthetic users\", \"is this AI user feedback real\".",
+   "inputs": [
+    "the synthetic output as produced",
+    "with the prompt if available",
+    "any real evidence held (transcripts",
+    "debriefs",
+    "codebook",
+    "survey data",
+    "past reports)"
+   ],
+   "output": "work/synthetic-check.md",
+   "steps": [
+    "Confirm where the synthetic answers came from and with which prompt, which decision they feed, and what real evidence exists.",
+    "Mark the whole input as SYNTHETIC at the top. Split it into single claims, one statement about what people think, do or want per row.",
+    "Match each claim against the real evidence. Mark it supported (verbatim quote with participant id), contradicted (verbatim quote), or no real evidence. A supported claim is credited to the real quote, never to the synthetic answer.",
+    "Check each claim for known failure modes: overpraise, generic justification, imagined experience, believable detail with no source, and a claim to speak for a whole group. Synthetic output can look fluent and agreeable while being unfounded, so test the content rather than the tone.",
+    "Give each claim a verdict. Contradicted claims are rejected. Unsupported claims become hypotheses, labelled as hypotheses, never as findings.",
+    "For every hypothesis, name the real study that would test it: the method, who, how many, and the link to the research plan."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-synthetic-user-check"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/contextual-inquiry",
+   "file": "01-research/skills/contextual-inquiry.md",
+   "slug": "contextual-inquiry",
+   "stage": "01-research",
+   "order": 15,
+   "step": null,
+   "name": "Plan and run a contextual inquiry",
+   "summary": "A plan for watching people do their real work in their real setting, asking about it as it happens and checking each interpretation with the person.",
+   "fires_when": "What users say and what they do look like two different stories, or a team needs to watch work where it happens; \"contextual inquiry\", \"observe users at work\", \"field visit plan\", \"watch how they really do it\", \"site visit notes\".",
+   "inputs": [
+    "the research questions or the research plan",
+    "where and when the work happens",
+    "who the participants are by role and situation",
+    "the access the team has"
+   ],
+   "output": "work/01-research.md#contextual",
+   "steps": [
+    "Confirm which research questions the visit serves, where and at what moment the behaviour happens, and who on site must agree to the visit.",
+    "Set the place and time. Choose the real setting and the moment the work peaks, with real documents and devices. Set the visit length and how many visits fit in a day, leaving time between visits for notes.",
+    "Adopt the stance: the participant is the expert and the researcher the apprentice. Watch the work, ask about it as it happens, and say what you think it means so the participant can correct you. An apprentice who lectures has stopped observing.",
+    "Plan the session in four parts: a primer (rapport, purpose, confidentiality), a transition (say you will interrupt with questions), the observation itself with questions on the research focus, and a wrap-up that summarises back to the participant.",
+    "Decide what to watch: workarounds, personal tools and notes, interruptions, handoffs to other people, hesitations, and one open row for the unexpected. Use two people where possible, one watching and one writing.",
+    "Build a note grid: time, what happened, what they used, what they said (verbatim), and interpretation, marked as such. Agree permissions in advance: the participant and the site owner agree to the visit, photos only with permission, no screens showing other people's data, and bystanders are never recorded.",
+    "Book a debrief for the same day as each visit."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-contextual-inquiry"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/ai-feature-study",
+   "file": "01-research/skills/ai-feature-study.md",
+   "slug": "ai-feature-study",
+   "stage": "01-research",
+   "order": 16,
+   "step": null,
+   "name": "Study how people meet an AI feature's wrong answers",
+   "summary": "A study that records what people expect from an AI feature and what they do when its output is wrong, incomplete or refused.",
+   "fires_when": "An AI feature ships soon and nobody has watched real users meet a wrong, incomplete or refused answer; \"AI feature user study\", \"how do users trust the AI output\", \"wrong answer testing\", \"wizard of oz for the AI\", \"what do users expect the AI to do\".",
+   "inputs": [
+    "what the feature does and what it outputs",
+    "whether a model exists (working",
+    "partial or none)",
+    "known wrong outputs from demos or pilots",
+    "the participants by role and situation"
+   ],
+   "output": "work/01-research.md#ai-feature",
+   "steps": [
+    "Confirm what the feature outputs, what the user does with the output, the model status, and which wrong outputs worry the team most.",
+    "Before anyone touches the feature, ask participants how they do the task today and what they expect the feature to do and not do. Record their words exactly.",
+    "Build tasks on the participant's own real input, such as their document or query, where the consent allows it. Otherwise use realistic inputs they choose. Do not use only scripted inputs that always work.",
+    "Plan wrong-answer scenarios in advance: a plausible wrong output, an incomplete one, and a refusal. For each, log what the participant does: notices it, checks it, corrects it, abandons the task, or trusts it over their own judgement. Note whether they can correct the output quickly, dismiss it, or see why it answered as it did.",
+    "After each task, ask trust and correction questions. Start with behaviour, then ask: what would you check before using this, how would you fix it, and would you act on it as it is?",
+    "If no model exists, plan a Wizard of Oz test. A person produces the responses behind the interface. Write the rules (closed and scripted, open, or a mix), script the wrong answers too, and pilot the set-up.",
+    "Plan the analysis: mismatches between expectation and behaviour, recovery in each wrong-answer scenario, and counts as \"[n] of [N] participants\" per group."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-ai-feature-study"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/interview-debrief",
+   "file": "01-research/skills/interview-debrief.md",
+   "slug": "interview-debrief",
+   "stage": "01-research",
+   "order": 17,
+   "step": null,
+   "name": "Write same-day debrief notes for a session",
+   "summary": "Notes from one session, written the same day, with verbatim quotes, observations and interpretations kept apart, and surprises recorded.",
+   "fires_when": "A research session has just finished and the notes are a wall of text, or a team wants clean, quotable notes from one interview or visit; \"debrief this session\", \"clean up my interview notes\", \"same-day notes\", \"session summary with quotes\".",
+   "inputs": [
+    "the transcript",
+    "typed notes or both from one session",
+    "with its date and method",
+    "the interview guide and the version used"
+   ],
+   "output": "work/01-research.md#debriefs",
+   "steps": [
+    "Record which session this is: participant id, date, method, guide version and observers.",
+    "Write the header with the participant id only. If a name, employer or contact detail appears, leave it out and ask for it to be removed from the chat.",
+    "List key quotes verbatim with timestamps, grouped by the guide's sections. Use the participant's exact words. Mark gaps as \"[inaudible, hh:mm]\". Never fill a gap.",
+    "Write observations, one per line: what the participant did or said, as seen or heard.",
+    "Write interpretations in their own list. Each one is labelled as an interpretation and linked to the observation it reads.",
+    "Record surprises: anything that broke an expectation, and the assumption or research question it touches.",
+    "Note follow-up: questions to add or change in the guide, items to verify, and gaps in the record, such as a failed recording, notes only, or an observer who joined late."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-interview-debrief"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/diary-study",
+   "file": "01-research/skills/diary-study.md",
+   "slug": "diary-study",
+   "stage": "01-research",
+   "order": 18,
+   "step": null,
+   "name": "Plan a diary study",
+   "summary": "A plan for participants to log moments as they happen over a set period, designed so the logging is fair to ask and the pattern can be seen.",
+   "fires_when": "A behaviour happens across days or weeks and cannot be recalled in an interview; \"diary study\", \"log the moments as they happen\", \"longitudinal study\", \"how do people use this over a few weeks\", \"daily entries from participants\".",
+   "inputs": [
+    "the research questions and the behaviour to be seen over time",
+    "the participants by behaviour",
+    "how they will log (app",
+    "form",
+    "messages or voice notes)"
+   ],
+   "output": "work/01-research.md#diary",
+   "steps": [
+    "Confirm the research questions, how and when the behaviour happens in real life, and how participants can log.",
+    "Run a fit check. Recurring, in-context behaviour over time suits a diary. A one-off decision belongs in an interview, so say so if that is the case.",
+    "Choose the logging design that matches how the behaviour occurs: event-based (each time it happens), interval-based (at a set time each day), or signal-based (when prompted).",
+    "Write entry prompts. Each asks about the moment just lived and can be answered in a few minutes. Photos and voice notes can be allowed. State the burden: entries per day, times minutes per entry, times days. Trim the plan until the burden is fair.",
+    "Plan the phases: planning, an onboarding call (how to log, a practice entry, what not to capture), the logging period with reminders on a set schedule, and a post-study interview with each participant.",
+    "Plan for drop-off. Over-recruit by a number you set, check in when entries stop, and pay in stages at milestones using the incentive plan. Report missing entries as missing.",
+    "Write the coding plan: tag entries to research questions as they arrive, note questions for the post-study interview, and pass codes to thematic analysis."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-diary-study"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/survey-design",
+   "file": "01-research/skills/survey-design.md",
+   "slug": "survey-design",
+   "stage": "01-research",
+   "order": 19,
+   "step": null,
+   "name": "Design a UX survey",
+   "summary": "A questionnaire built from the decision it serves, where every question has a planned use and asks one thing in neutral words.",
+   "fires_when": "A survey is about to go out, or a draft contains questions like \"don't you agree\"; \"UX survey\", \"write survey questions\", \"is this survey leading\", \"quick survey before launch\", \"survey questionnaire\".",
+   "inputs": [
+    "the decision the survey serves and who decides",
+    "who will be asked and how they are reached",
+    "the draft questions if any"
+   ],
+   "output": "work/01-research.md#survey-design",
+   "steps": [
+    "Confirm the one decision the survey informs, who answers and how they are reached, and what will be compared (groups, or before and after).",
+    "Plan the analysis before writing questions. For each question, name the comparison or chart it feeds. A question with no planned use is cut. If the survey serves several decisions, split it into several surveys or choose another method.",
+    "Give each question one construct. Split double-barrelled items. Ask about behaviour as frequency ranges with a clear time frame.",
+    "Use neutral wording. Replace agree-disagree statements with a choice between alternatives, because agree-disagree wording invites agreement. Choose scales with or without a midpoint on purpose, and randomise options where their order could bias answers.",
+    "Choose open or closed questions for each item. Closed when the options are known and complete, and at most one open question. Do not switch formats between rounds, because a change of format changes the answers.",
+    "Order the questions: screen-outs first, then behaviour, then attitude, with sensitive items last. Check whether an earlier question could colour a later one.",
+    "Pilot with a number of people you set. Note where they hesitated or guessed, fix the wording, then field the survey. Write down what the sample can and cannot show. A convenience sample has no true margin of error."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-survey-design"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/survey-analysis",
+   "file": "01-research/skills/survey-analysis.md",
+   "slug": "survey-analysis",
+   "stage": "01-research",
+   "order": 20,
+   "step": null,
+   "name": "Analyse survey responses honestly",
+   "summary": "A survey analysis that states who answered, shows distributions with their bases, codes the open text, and says what the data cannot show.",
+   "fires_when": "A survey export has arrived and someone is about to average a rating scale into a headline; \"analyse this survey\", \"survey results\", \"cross-tab these answers\", \"code the open text\", \"is this difference real\".",
+   "inputs": [
+    "the response export",
+    "the questionnaire wording",
+    "how people were invited",
+    "how many were asked",
+    "the fielding dates"
+   ],
+   "output": "work/01-research.md#survey-analysis",
+   "steps": [
+    "Confirm the decision the survey serves, the exclusion rules you set before looking at results, and the minimum base for any subgroup.",
+    "State who answered: how many were invited, answered and completed, the fielding dates and the channel. Compare who answered with who was asked, and name who is likely missing.",
+    "Write the cleaning log. Each exclusion rule (for example speeders, straight-lining, duplicates or failed checks) is listed with the count removed. The rules come from step 1, never from the results.",
+    "Give frequencies for each question with the base on every figure. Show rating scales as the full distribution, not as an average, and flag splits, floors and ceilings.",
+    "Run cross-tabs only where every subgroup meets the minimum base. Below that, suppress the cell and say why. Describe differences as hints unless the sample design supports more.",
+    "Code the open text. Each code has a one-line definition, a count written as \"[n] of [N] responses\", and verbatim quotes with response ids.",
+    "Write what the data cannot say: why people answered as they did, what they will actually do, and what non-responders might think. Turn each limit into a follow-up question for interviews."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-survey-analysis"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/thematic-analysis",
+   "file": "01-research/skills/thematic-analysis.md",
+   "slug": "thematic-analysis",
+   "stage": "01-research",
+   "order": 21,
+   "step": null,
+   "name": "Code interviews into themes with quotes kept",
+   "summary": "A coded analysis of several sessions, where each theme has a count of participants, verbatim quotes, and the counter-examples kept beside it.",
+   "fires_when": "Several sessions are done and the team wants to know what came up across them; \"thematic analysis\", \"themes from these interviews\", \"code the transcripts\", \"what patterns are in the interviews\", \"affinity map the notes\".",
+   "inputs": [
+    "transcripts or interview debrief notes",
+    "one file or block per participant id",
+    "the research questions and the guide version used"
+   ],
+   "output": "work/01-research.md#themes",
+   "steps": [
+    "Confirm the research questions that frame the coding, whether a codebook from an earlier round can be reused, and the minimum number of participants needed before something counts as a theme.",
+    "State the evidence base: which sessions have full transcripts, which have notes only, and what is missing. Read everything once before writing any code.",
+    "Code the data. Each code is a short label with a one-line definition, one example that fits and one that does not, so two people would code a passage the same way. Merge near-duplicate codes early.",
+    "Group related codes into candidate themes. Check each one against the data by going back to the passages, counting distinct participants, and dropping or splitting any theme that only holds together because of its label.",
+    "For each theme, write its definition, its count as \"[n] of [N] participants\", verbatim quotes with participant id and timestamp, and any counter-examples. Keep counter-examples inside the theme's entry, not in a footnote.",
+    "List anything from a single participant under single-voice observations, kept apart from themes. Note where the codes disagree with what the team expected, because that list is often the most useful part.",
+    "Prepare an affinity export: one quote or observation per note, with its participant id, clustered under the theme names, so the team can rearrange it on a shared board."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-thematic-analysis"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/insight-statements",
+   "file": "01-research/skills/insight-statements.md",
+   "slug": "insight-statements",
+   "stage": "01-research",
+   "order": 22,
+   "step": null,
+   "name": "Write insight statements with tensions",
+   "summary": "Insights that say what the evidence means, using one tension each, with the counts, quotes and confidence shown beside them.",
+   "fires_when": "Themes or findings are done and the room still asks \"so what?\"; \"write the insights\", \"what do these findings mean\", \"turn themes into insights\", \"what is the tension here\".",
+   "inputs": [
+    "the codebook and themes",
+    "usability findings or survey analysis",
+    "the research questions and the decision the study serves"
+   ],
+   "output": "work/01-research.md#insights",
+   "steps": [
+    "Confirm which themes, findings and survey results you draw on, what decision is coming, and what the team believed before the study.",
+    "Confirm the evidence base: which artefacts, how many participants and responses, and which methods. Insights draw only on these.",
+    "Look for tensions: where what people want and what they do diverge, where two findings collide, and where a workaround shows an unmet need.",
+    "Write each insight as \"[people in a situation] want X but do Y because Z\", in one or two sentences. Describe a situation or group, never one identifiable participant. If the data does not show the cause, write \"because [unclear]\" and add the question that would find it.",
+    "Attach the evidence: source themes, participant ids, a count as \"[n] of [N]\", and one or two verbatim quotes.",
+    "Give each insight a confidence rating (high, medium or low) with its reason: number of participants, consistency across methods, or limits of the method.",
+    "Test each insight. It must be true to the data, new to this team, and open more than one idea. Anything the team already believed moves to confirmations. Anything that fails \"true to the data\" is cut.",
+    "Order the insights by how much each would change what the team was about to do."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-insight-statements"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "01-research/desk-research",
+   "file": "01-research/skills/desk-research.md",
+   "slug": "desk-research",
+   "stage": "01-research",
+   "order": 23,
+   "step": null,
+   "name": "Summarise what is already known before new research",
+   "summary": "A table of claims from existing sources, each with its date and method, sorted into established and suggestive, with the open questions that only new research can answer.",
+   "fires_when": "A study is about to start and nobody has checked what the team already knows; \"desk research\", \"what do we already know\", \"what did last year's research say\", \"summarise existing research\", \"do we need to research this again\".",
+   "inputs": [
+    "the decision the coming study serves",
+    "past research reports",
+    "repository entries",
+    "analytics exports",
+    "support themes or service notes with their dates",
+    "the date or event after which findings are stale"
+   ],
+   "output": "work/01-research.md#known",
+   "steps": [
+    "Confirm the decision the study serves, the date or event after which findings are stale, and which sources you have.",
+    "Read only the material you provide. For each claim relevant to the decision, write one row: the claim, its source, its date, and the method and sample as the source states them.",
+    "Sort each claim as established (clear method, still current) or suggestive (small or unknown sample, old, second-hand, or unclear method). Give a reason for every row.",
+    "Apply the staleness rule. Stale claims stay in the table, marked stale, because they show what to re-check rather than what to trust.",
+    "List contradictions between sources side by side. A contradiction is a finding in itself, so do not average it away.",
+    "Write two closing lists: open questions that only primary research can answer, and a \"do not research again\" list, each item with the source that answers it.",
+    "Where the record is silent, write \"nothing found\". That is a result, and it goes into the open questions."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-desk-research"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
    "id": "02-ideation/frame-problem",
    "file": "02-ideation/skills/frame-problem.md",
    "slug": "frame-problem",
@@ -1287,6 +1943,41 @@
    ],
    "version": "1.0",
    "updated": "2026-10-22"
+  },
+  {
+   "id": "02-ideation/opportunity-tree",
+   "file": "02-ideation/skills/opportunity-tree.md",
+   "slug": "opportunity-tree",
+   "stage": "02-ideation",
+   "order": 6,
+   "step": null,
+   "name": "Map opportunities and ideas as an opportunity solution tree",
+   "summary": "A tree that links one outcome to the unmet needs found in research, several ideas for one chosen need, and the smallest test for each idea.",
+   "fires_when": "Research has produced many needs and the team is about to jump to the first idea; \"opportunity solution tree\", \"which need should we work on\", \"map the opportunities\", \"compare ideas for this problem\", \"what do we test first\".",
+   "inputs": [
+    "the outcome the team owns",
+    "as set by the product lead",
+    "interview findings (themes",
+    "insight statements",
+    "jobs",
+    "pain points) with quotes and participant ids",
+    "any ideas already on the table"
+   ],
+   "output": "work/02-direction.md#opportunities",
+   "steps": [
+    "Confirm the outcome and who set it, which studies count as evidence, and who will choose the target opportunity.",
+    "Write the outcome at the root exactly as given. If none is given, leave a placeholder. Never invent a metric.",
+    "List the opportunities. For each, take a need, pain point or desire from the findings with its quotes, participant ids and a count. Phrase it as a need in the participant's terms, never as a feature. Any need with no quote goes under open questions.",
+    "Structure the tree. Group large opportunities under smaller, more specific ones, so the target can be small enough to act on in one cycle.",
+    "Show the evidence for each opportunity side by side. A named person chooses the target. Claude does not rank the opportunities for them.",
+    "Under the target, set out at least three candidate ideas, including any already on the table. Never record one idea alone.",
+    "For each idea, name the riskiest assumption (will it be used, is it valuable, can people use it, can it be built), the smallest test with real people, and the result that would change the plan."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-opportunity-tree"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
   },
   {
    "id": "03-ux-design/platform-map",
@@ -2502,6 +3193,102 @@
    "updated": "2026-10-22"
   },
   {
+   "id": "07-qa-accessibility/accessible-research-sessions",
+   "file": "07-qa-accessibility/skills/accessible-research-sessions.md",
+   "slug": "accessible-research-sessions",
+   "stage": "07-qa-accessibility",
+   "order": 6,
+   "step": null,
+   "name": "Plan research sessions with disabled and older participants",
+   "summary": "Designs recruitment, access, consent and session setup so that disabled and older people can take part as themselves, using their own technology and settings.",
+   "fires_when": "No disabled person has taken part in research, or a study must include people with access needs; \"accessible research sessions\", \"recruit disabled users\", \"research with people who use screen readers\", \"access needs for participants\", \"older users in testing\".",
+   "inputs": [
+    "the research plan or recruitment brief",
+    "the session format (remote",
+    "in their place or a lab)",
+    "the tasks or topics planned",
+    "the consent form in use (work/consent.md if present)"
+   ],
+   "output": "work/07-qa-report.md#accessible-sessions",
+   "steps": [
+    "Confirm the session format, the parts of the product the study covers, and who owns recruitment and consent.",
+    "Recruit on purpose. The recruitment brief says that disabled people and people with limited digital skills are welcome. Name channels that reach them, and aim for a spread of access needs: vision, hearing, motor, cognitive, and older users. The research lead sets the numbers.",
+    "Ask access needs in advance with an open question: format of materials, timing, breaks, interpreters or supporters, location, and anything else that helps. Keep only what is needed to run the session. Never record a diagnosis.",
+    "Use the participant's own assistive technology and settings, ideally in the place they normally use them. A lab set-up is the fallback, stated as one.",
+    "Prepare consent in accessible formats: easy read, large print, screen reader friendly, and verbal. Agree in advance whether a supporter or interpreter is present, and make clear that the participant still speaks for themselves.",
+    "Adjust the session: longer slots, fewer tasks, breaks, the moderator's pace, captions or sign language where needed. Pilot the set-up before the first real session.",
+    "Write an analysis note: findings are stated per person and per need, and never generalised to all disabled people."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-accessible-sessions"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "07-qa-accessibility/unmoderated-test-plan",
+   "file": "07-qa-accessibility/skills/unmoderated-test-plan.md",
+   "slug": "unmoderated-test-plan",
+   "stage": "07-qa-accessibility",
+   "order": 7,
+   "step": null,
+   "name": "Plan an unmoderated usability test",
+   "summary": "A plan for a usability test that runs without a moderator, where the task wording on screen has to carry the whole session.",
+   "fires_when": "A round of usability tests must run without a moderator, such as ten sessions by Friday; \"unmoderated usability test\", \"remote test without a moderator\", \"task wording for testers\", \"self-running usability test\".",
+   "inputs": [
+    "the research questions",
+    "the design under test (link or screenshots with invented test data)",
+    "the devices people will use",
+    "who should take part in behaviour terms"
+   ],
+   "output": "work/07-qa-report.md#usability-plan",
+   "steps": [
+    "Confirm what the team needs to learn, how finished the prototype is, and whether the tool records screen only or screen and audio.",
+    "Run the fit check. Early prototypes, complex or sensitive tasks, and studies that need follow-up questions go to a moderated test. Record which parts fail and stop there for those parts.",
+    "Write tasks that stand alone: one goal per task, the starting point stated, a clear end (\"when you have done X, select Done\"), and no interface words that give the answer away. Read each task as a stranger with no context would.",
+    "Define success for each task before launch, in terms the recording or tool data can show: reached a page, chose an option, entered a value.",
+    "Write a short in-tool screener built on behaviour questions, and a think-aloud instruction if audio is recorded.",
+    "Add attention and comprehension checks. After a task is read, the tester restates it in their own words. Sessions where the task was misunderstood, or where the tester critiqued the design instead of doing the task, are flagged as unusable for review.",
+    "Pilot on the real devices with a number of testers you set, fix the wording, then launch. Name the person who watches every recording and the date by which they will do it."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-unmoderated-test-plan"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "07-qa-accessibility/usability-findings",
+   "file": "07-qa-accessibility/skills/usability-findings.md",
+   "slug": "usability-findings",
+   "stage": "07-qa-accessibility",
+   "order": 8,
+   "step": null,
+   "name": "Turn usability sessions into rated findings",
+   "summary": "A set of task results, a shared observation sheet, and a list of usability issues rated by severity, each with evidence from the sessions.",
+   "fires_when": "Usability sessions are done and the team needs to know what happened on each task and which problems matter most; \"usability findings\", \"rate these usability issues\", \"severity ratings\", \"did they complete the task\", \"rainbow spreadsheet\", \"what do the test notes say\".",
+   "inputs": [
+    "session notes",
+    "observer grids or transcripts per participant id with timestamps",
+    "the test plan with its tasks and success criteria set before testing"
+   ],
+   "output": "work/07-qa-report.md#usability-findings",
+   "steps": [
+    "Confirm the success criteria for each task, which were set before testing, who else will rate severity, and which tasks matter most to the decision.",
+    "For each task, count the participants who completed it, completed it with help, and did not complete it, as \"[n] of [N]\" against the criteria. Never move the criteria after seeing the data.",
+    "For each task, set what people did beside what they said. Where the two differ, behaviour leads, and the gap is logged as a finding.",
+    "Build a rainbow sheet: one observation per row, and a mark under each participant id who showed it. Merge rows that describe the same behaviour in different words.",
+    "Write the issue list. Each issue has one problem, where it happens, and its evidence: participant ids, verbatim quotes and timestamps. One cause can show up on several screens; record it once.",
+    "Propose a severity for each issue using frequency, impact (how hard it is to get past) and persistence (once, or every time). Use this scale: 0 not a problem, 1 cosmetic, 2 minor, 3 major, 4 catastrophic. Mark each one \"proposed\" until the team confirms it. Ask at least two raters to score, because single raters disagree.",
+    "List the clips to pull: the timestamps that show each issue rated 3 or 4."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-usability-findings"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
    "id": "08-analysis/success-metrics",
    "file": "08-analysis/skills/success-metrics.md",
    "slug": "success-metrics",
@@ -2659,6 +3446,73 @@
    ],
    "version": "1.0",
    "updated": "2026-10-22"
+  },
+  {
+   "id": "08-analysis/usability-benchmark",
+   "file": "08-analysis/skills/usability-benchmark.md",
+   "slug": "usability-benchmark",
+   "stage": "08-analysis",
+   "order": 6,
+   "step": null,
+   "name": "Run a usability benchmark across rounds",
+   "summary": "A protocol that fixes the tasks and metrics before any data exists, so that each round can be compared with the last on the same terms.",
+   "fires_when": "Leadership asks whether a redesign made things better and there is no baseline; \"usability benchmark\", \"did the redesign improve it\", \"track task success over rounds\", \"SUS and SEQ over time\", \"compare before and after\".",
+   "inputs": [
+    "the flows to track",
+    "the comparison point (previous version",
+    "before and after a redesign",
+    "or a set date)",
+    "the cadence of rounds",
+    "any results already collected per task and per session"
+   ],
+   "output": "work/08-measurement.md#benchmark",
+   "steps": [
+    "Confirm the comparison point, the flows that matter to the decision, and how many sessions can run in each round.",
+    "Freeze the tasks: the same wording, test data and start point in every round. Log any change, because a change breaks the comparison.",
+    "Define each metric before any data is collected. Task success is binary, with criteria per task. Time on task uses successful attempts only, and benchmark sessions do not use think-aloud. The Single Ease Question is asked after each task on a 7-point scale. The System Usability Scale is asked at the end of the session, with 10 items on a 5-point scale.",
+    "Write the SUS scoring steps into the protocol: for odd items subtract 1, for even items subtract the answer from 5, add the results, and multiply by 2.5 to give a score from 0 to 100.",
+    "State the sample. Benchmarks need larger samples than qualitative rounds. The research lead sets the number, and the note says what that sample can and cannot show.",
+    "Fill the results table only from sessions that were actually run and pasted in, per task and per round, with n. Empty cells read \"not yet collected\". Never estimate, round or extrapolate a score.",
+    "Name the owner, the re-run date, and the person who sets what counts as a change worth acting on. Set that threshold before the next round, not after seeing the results."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-usability-benchmark"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
+  },
+  {
+   "id": "08-analysis/research-readout",
+   "file": "08-analysis/skills/research-readout.md",
+   "slug": "research-readout",
+   "stage": "08-analysis",
+   "order": 7,
+   "step": null,
+   "name": "Write a research readout that ends in a decision",
+   "summary": "A readout that opens with the decision asked, supports it with three to five insights and their evidence, and says what the study did not learn.",
+   "fires_when": "Insights are written and checked and the room needs to leave with a decision, not a warm feeling; \"research readout\", \"present the findings\", \"readout deck\", \"memo for people who were not in the sessions\", \"what do we need them to decide\".",
+   "inputs": [
+    "the insight statements or themes with their quotes",
+    "participant ids and counts",
+    "the decision and research questions from the research plan",
+    "the decider and the date the decision is needed",
+    "the audience (live or read alone)"
+   ],
+   "output": "work/08-measurement.md#readout",
+   "steps": [
+    "Confirm the decision the readout asks for, who makes it and by what date, and whether it is presented live, read cold, or both.",
+    "Open with the bottom line: the decision asked, the recommendation, the decider and the date. If the study does not support a recommendation, say so here.",
+    "Choose three to five insights that bear on that decision. Put everything else in an appendix. Each insight carries one verbatim quote with participant id and timestamp, a count as \"[n] of [N] participants\", and its source. A single voice is labelled as a single-voice observation, never a theme.",
+    "Write what the study did not learn: open research questions, groups not reached, and method limits. Leaving this out is how a readout overclaims.",
+    "Write each recommendation with its confidence (high, medium or low), the reason for that confidence (number of participants, consistency, method), and the insights it rests on. Use no new numbers. A metric that is not in the study data does not appear.",
+    "Prepare two versions: a live version (slides with speaker notes and the clips to play) and a read-cold memo that stands without a presenter.",
+    "Close with a decision section: the options, the named decider and the date."
+   ],
+   "draws_on": [
+    "ux-research-pack/uxr-readout-deck"
+   ],
+   "version": "1.0",
+   "updated": "2026-11-17"
   },
   {
    "id": "09-workflow-tooling/project-setup",
@@ -2944,6 +3798,14 @@
    "summary": "A catalogue of AI writing patterns and how to fix them.",
    "url": "https://github.com/blader/humanizer",
    "licence": "MIT"
+  },
+  "ux-research-pack": {
+   "owner": "polar-bear-org",
+   "author": "90n",
+   "year": "2025",
+   "summary": "UX research: planning, recruiting, consent, running, synthesising and sharing research. Internal use only, see NOTICES.md.",
+   "url": "https://github.com/polar-bear-org/claude-skills/tree/main/packs/ux-research-pack",
+   "licence": "LicenseRef-PolarBear-Internal-Use"
   }
  },
  "originals": [
@@ -6267,6 +7129,378 @@
    "stage": "06-design-critique",
    "used_by": [
     "06-design-critique/slop-check"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-participant-screener",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-participant-screener",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-participant-screener/SKILL.md",
+   "desc": "A short screener that finds the people the study needs by asking about recent behaviour, with a hidden answer key that a person reviews.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/participant-screener"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-recruitment-brief",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-recruitment-brief",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-recruitment-brief/SKILL.md",
+   "desc": "A brief that states who to recruit in behaviour terms, who would waste a slot, which channels to use, and who owns the bookings.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/recruitment-brief"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-assumption-map",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-assumption-map",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-assumption-map/SKILL.md",
+   "desc": "Places each assumption by importance and evidence, and shows which risky unknowns to research first.",
+   "stage": "02-ideation",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-research-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-research-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-research-plan/SKILL.md",
+   "desc": "Writes a research plan with the decision it informs, questions, method, sample, timeline and what it will not answer.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-interview-guide",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-interview-guide",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-interview-guide/SKILL.md",
+   "desc": "Maps research questions to interview questions, with story openers, probes, a time budget and a leading-question check.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-usability-test-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-usability-test-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-test-plan/SKILL.md",
+   "desc": "Writes a moderated usability test plan with task scenarios, success set in advance, think-aloud prompts and an observer grid.",
+   "stage": "07-qa-accessibility",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-journey-map",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-journey-map",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-journey-map/SKILL.md",
+   "desc": "Maps stages, actions, thoughts, feelings and pain points in participants' words, with each cell tied to evidence.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-jtbd-statements",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-jtbd-statements",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-jtbd-statements/SKILL.md",
+   "desc": "Writes jobs to be done with situation, motivation and outcome, plus switching forces, each tied to quotes.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-consent-form",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-consent-form",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-consent-form/SKILL.md",
+   "desc": "A plain-language information sheet and a set of separate consent items, so that participants know exactly what they agree to.",
+   "stage": "00-governance",
+   "used_by": [
+    "00-governance/consent-form"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-evidence-trace-audit",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-evidence-trace-audit",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-evidence-trace-audit/SKILL.md",
+   "desc": "An audit that lists each claim in a finished draft, links it to the evidence behind it, and flags what cannot be traced, with one fix per flag.",
+   "stage": "00-governance",
+   "used_by": [
+    "00-governance/evidence-trace-audit"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-action-tracker",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-action-tracker",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-action-tracker/SKILL.md",
+   "desc": "A tracker that records, for each recommendation, the owner's decision, the planned follow-up, and whether a change was confirmed.",
+   "stage": "00-governance",
+   "used_by": [
+    "00-governance/research-action-tracker"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-data-handling-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-data-handling-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-data-handling-plan/SKILL.md",
+   "desc": "A plan that lists each type of data a study collects, where it lives, who can see it, and when it is deleted.",
+   "stage": "00-governance",
+   "used_by": [
+    "00-governance/research-data-plan"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-repository-entry",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-repository-entry",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-repository-entry/SKILL.md",
+   "desc": "Entries at four levels (experiment, fact, insight, recommendation), each linked to the level below, so that every conclusion can be traced to what was observed.",
+   "stage": "00-governance",
+   "used_by": [
+    "00-governance/research-repository-entry"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-tagging-taxonomy",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-tagging-taxonomy",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-tagging-taxonomy/SKILL.md",
+   "desc": "A short set of broad tags, each with a definition, with rules for adding tags, a named owner, and a check that people can find things with the labels.",
+   "stage": "00-governance",
+   "used_by": [
+    "00-governance/tagging-taxonomy"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-ai-feature-study",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-ai-feature-study",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-ai-feature-study/SKILL.md",
+   "desc": "A study that records what people expect from an AI feature and what they do when its output is wrong, incomplete or refused.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/ai-feature-study"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-contextual-inquiry",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-contextual-inquiry",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-contextual-inquiry/SKILL.md",
+   "desc": "A plan for watching people do their real work in their real setting, asking about it as it happens and checking each interpretation with the person.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/contextual-inquiry"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-desk-research",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-desk-research",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-desk-research/SKILL.md",
+   "desc": "A table of claims from existing sources, each with its date and method, sorted into established and suggestive, with the open questions that only new research can answer.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/desk-research"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-diary-study",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-diary-study",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-diary-study/SKILL.md",
+   "desc": "A plan for participants to log moments as they happen over a set period, designed so the logging is fair to ask and the pattern can be seen.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/diary-study"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-insight-statements",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-insight-statements",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-insight-statements/SKILL.md",
+   "desc": "Insights that say what the evidence means, using one tension each, with the counts, quotes and confidence shown beside them.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/insight-statements"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-interview-debrief",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-interview-debrief",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-interview-debrief/SKILL.md",
+   "desc": "Notes from one session, written the same day, with verbatim quotes, observations and interpretations kept apart, and surprises recorded.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/interview-debrief"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-participant-database",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-participant-database",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-participant-database/SKILL.md",
+   "desc": "A short plan for keeping people who agreed to be contacted again, with limits on how often each person is contacted and a clear way to opt out.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/participant-database"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-incentive-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-incentive-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-incentive-plan/SKILL.md",
+   "desc": "A plan that sets out what each study type receives, how and when it is paid, and the rules for sessions that do not go to plan.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/participant-incentives"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-survey-analysis",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-survey-analysis",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-survey-analysis/SKILL.md",
+   "desc": "A survey analysis that states who answered, shows distributions with their bases, codes the open text, and says what the data cannot show.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/survey-analysis"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-survey-design",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-survey-design",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-survey-design/SKILL.md",
+   "desc": "A questionnaire built from the decision it serves, where every question has a planned use and asks one thing in neutral words.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/survey-design"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-synthetic-user-check",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-synthetic-user-check",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-synthetic-user-check/SKILL.md",
+   "desc": "Tests each claim in synthetic user output against real evidence, and separates what may become a hypothesis from what must be rejected as a finding.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/synthetic-user-check"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-thematic-analysis",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-thematic-analysis",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-thematic-analysis/SKILL.md",
+   "desc": "A coded analysis of several sessions, where each theme has a count of participants, verbatim quotes, and the counter-examples kept beside it.",
+   "stage": "01-research",
+   "used_by": [
+    "01-research/thematic-analysis"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-opportunity-tree",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-opportunity-tree",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-opportunity-tree/SKILL.md",
+   "desc": "A tree that links one outcome to the unmet needs found in research, several ideas for one chosen need, and the smallest test for each idea.",
+   "stage": "02-ideation",
+   "used_by": [
+    "02-ideation/opportunity-tree"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-accessible-sessions",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-accessible-sessions",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-accessible-sessions/SKILL.md",
+   "desc": "Designs recruitment, access, consent and session setup so that disabled and older people can take part as themselves, using their own technology and settings.",
+   "stage": "07-qa-accessibility",
+   "used_by": [
+    "07-qa-accessibility/accessible-research-sessions"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-unmoderated-test-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-unmoderated-test-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-unmoderated-test-plan/SKILL.md",
+   "desc": "A plan for a usability test that runs without a moderator, where the task wording on screen has to carry the whole session.",
+   "stage": "07-qa-accessibility",
+   "used_by": [
+    "07-qa-accessibility/unmoderated-test-plan"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-usability-findings",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-usability-findings",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-findings/SKILL.md",
+   "desc": "A set of task results, a shared observation sheet, and a list of usability issues rated by severity, each with evidence from the sessions.",
+   "stage": "07-qa-accessibility",
+   "used_by": [
+    "07-qa-accessibility/usability-findings"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-readout-deck",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-readout-deck",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-readout-deck/SKILL.md",
+   "desc": "A readout that opens with the decision asked, supports it with three to five insights and their evidence, and says what the study did not learn.",
+   "stage": "08-analysis",
+   "used_by": [
+    "08-analysis/research-readout"
+   ]
+  },
+  {
+   "key": "ux-research-pack/uxr-usability-benchmark",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-usability-benchmark",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-benchmark/SKILL.md",
+   "desc": "A protocol that fixes the tasks and metrics before any data exists, so that each round can be compared with the last on the same terms.",
+   "stage": "08-analysis",
+   "used_by": [
+    "08-analysis/usability-benchmark"
    ]
   }
  ],

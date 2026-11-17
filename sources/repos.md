@@ -1,6 +1,6 @@
 # Source repositories
 
-Repositories whose skills were read and consolidated. All are MIT licensed; see NOTICES.md.
+Repositories whose skills were read and consolidated or linked. Licences are in NOTICES.md. The UX Research Pack is for internal use only; the others are MIT.
 
 | Repository | Author | Skills read | Used in consolidated skills | Covers |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Repositories whose skills were read and consolidated. All are MIT licensed; see 
 | [claude2figma](https://github.com/senlindesign/claude2figma) | Sen Lin | 4 | 4 | Design system compliance for AI-generated Figma work: preflight, library-first, style binding. |
 | [stop-slop](https://github.com/hardikpandya/stop-slop) | Hardik Pandya | 1 | 1 | Rules that remove AI writing tells. |
 | [humanizer](https://github.com/blader/humanizer) | Siqi Chen | 1 | 1 | A catalogue of AI writing patterns and how to fix them. |
+| [ux-research-pack](https://github.com/polar-bear-org/claude-skills/tree/main/packs/ux-research-pack) | 90n | 32 | 26 | UX research: planning, recruiting, consent, running, synthesising and sharing research. Internal use only, see NOTICES.md. |
 
 ## Original to consolidated map
 
@@ -180,3 +181,29 @@ Repositories whose skills were read and consolidated. All are MIT licensed; see 
 | [ui-ux-pro-max-skill / ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) | 04-ui-design/visual-direction, 06-design-critique/slop-check |
 | [stop-slop / stop-slop](https://github.com/hardikpandya/stop-slop/blob/main/SKILL.md) | 03-ux-design/ux-writing, 06-design-critique/slop-check |
 | [humanizer / humanizer](https://github.com/blader/humanizer/blob/main/SKILL.md) | 06-design-critique/slop-check |
+| [ux-research-pack / uxr-participant-screener](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-participant-screener/SKILL.md) | 01-research/participant-screener |
+| [ux-research-pack / uxr-recruitment-brief](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-recruitment-brief/SKILL.md) | 01-research/recruitment-brief |
+| [ux-research-pack / uxr-consent-form](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-consent-form/SKILL.md) | 00-governance/consent-form |
+| [ux-research-pack / uxr-evidence-trace-audit](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-evidence-trace-audit/SKILL.md) | 00-governance/evidence-trace-audit |
+| [ux-research-pack / uxr-action-tracker](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-action-tracker/SKILL.md) | 00-governance/research-action-tracker |
+| [ux-research-pack / uxr-data-handling-plan](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-data-handling-plan/SKILL.md) | 00-governance/research-data-plan |
+| [ux-research-pack / uxr-repository-entry](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-repository-entry/SKILL.md) | 00-governance/research-repository-entry |
+| [ux-research-pack / uxr-tagging-taxonomy](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-tagging-taxonomy/SKILL.md) | 00-governance/tagging-taxonomy |
+| [ux-research-pack / uxr-ai-feature-study](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-ai-feature-study/SKILL.md) | 01-research/ai-feature-study |
+| [ux-research-pack / uxr-contextual-inquiry](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-contextual-inquiry/SKILL.md) | 01-research/contextual-inquiry |
+| [ux-research-pack / uxr-desk-research](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-desk-research/SKILL.md) | 01-research/desk-research |
+| [ux-research-pack / uxr-diary-study](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-diary-study/SKILL.md) | 01-research/diary-study |
+| [ux-research-pack / uxr-insight-statements](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-insight-statements/SKILL.md) | 01-research/insight-statements |
+| [ux-research-pack / uxr-interview-debrief](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-interview-debrief/SKILL.md) | 01-research/interview-debrief |
+| [ux-research-pack / uxr-participant-database](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-participant-database/SKILL.md) | 01-research/participant-database |
+| [ux-research-pack / uxr-incentive-plan](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-incentive-plan/SKILL.md) | 01-research/participant-incentives |
+| [ux-research-pack / uxr-survey-analysis](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-survey-analysis/SKILL.md) | 01-research/survey-analysis |
+| [ux-research-pack / uxr-survey-design](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-survey-design/SKILL.md) | 01-research/survey-design |
+| [ux-research-pack / uxr-synthetic-user-check](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-synthetic-user-check/SKILL.md) | 01-research/synthetic-user-check |
+| [ux-research-pack / uxr-thematic-analysis](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-thematic-analysis/SKILL.md) | 01-research/thematic-analysis |
+| [ux-research-pack / uxr-opportunity-tree](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-opportunity-tree/SKILL.md) | 02-ideation/opportunity-tree |
+| [ux-research-pack / uxr-accessible-sessions](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-accessible-sessions/SKILL.md) | 07-qa-accessibility/accessible-research-sessions |
+| [ux-research-pack / uxr-unmoderated-test-plan](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-unmoderated-test-plan/SKILL.md) | 07-qa-accessibility/unmoderated-test-plan |
+| [ux-research-pack / uxr-usability-findings](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-findings/SKILL.md) | 07-qa-accessibility/usability-findings |
+| [ux-research-pack / uxr-readout-deck](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-readout-deck/SKILL.md) | 08-analysis/research-readout |
+| [ux-research-pack / uxr-usability-benchmark](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-benchmark/SKILL.md) | 08-analysis/usability-benchmark |

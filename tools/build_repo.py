@@ -225,7 +225,7 @@ reg += ["", "## Not yet read", ""] + [f"- [{b['title']}]({b['url']})" for b in S
 reg += ["", "## Unavailable", ""] + [f"- {d['title']}: {d['reason']}" for d in S["dead"]]
 write("sources/register.md", "\n".join(reg))
 
-rep = ["# Source repositories", "", "Repositories whose skills were read and consolidated. All are MIT licensed; see NOTICES.md.", "",
+rep = ["# Source repositories", "", "Repositories whose skills were read and consolidated or linked. Licences are in NOTICES.md. The UX Research Pack is for internal use only; the others are MIT.", "",
        "| Repository | Author | Skills read | Used in consolidated skills | Covers |", "|---|---|---|---|---|"]
 for k, r in REPOS.items():
     mine = [o for o in S["originals"] if o["repo"] == k]
@@ -247,12 +247,20 @@ notice = ["# Third-party notices", "", "Skills in this repository are rewritten 
           "Each is used under the MIT licence, reproduced once at the end.", ""]
 holders = {}
 for k, r in REPOS.items():
-    if k == "design-leadership-skills":
+    if k == "design-leadership-skills" or r["licence"] != "MIT":
         continue
     holders.setdefault((r["author"], r["year"]), []).append(f"[{k}]({r['url']})")
 for (a, y), rs in holders.items():
     notice.append(f"- Copyright (c) {y} {a}: {', '.join(rs)}")
-notice += ["", "Post and article sources are linked, summarised in our own words and not copied.", "", "## MIT licence", "", MIT]
+notice += ["", "Post and article sources are linked, summarised in our own words and not copied.", "",
+           "## Internal-use material: UX Research Pack", "",
+           "The skills whose Sources section names `ux-research-pack` are rewritten from the UX Research with Claude Pack by 90n, "
+           "[polar-bear-org/claude-skills](https://github.com/polar-bear-org/claude-skills/tree/main/packs/ux-research-pack). "
+           "That pack is licensed for internal use only, so it is not MIT-licensed and the MIT terms below do not cover it. "
+           "Its licence is in [licenses/ux-research-pack/LICENSE.md](licenses/ux-research-pack/LICENSE.md). "
+           "The six pack skills listed under \"More skills in the original repositories\" are links only and contain none of its text.",
+           "", "Before this repository is shared outside your organisation, remove the skills that name `ux-research-pack`, unless 90n gives permission to publish them.", "",
+           "## MIT licence", "", MIT]
 write("NOTICES.md", "\n".join(notice))
 
 # work templates

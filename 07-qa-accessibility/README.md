@@ -19,6 +19,9 @@ Needs the design or build. Accessibility and design QA can run on any existing p
 | 3 | [Check legal accessibility requirements](skills/compliance-check.md) | 8 | Planning or releasing a product; "which accessibility laws apply", "do we need to meet WCAG"; entering a new market. |
 | 4 | [Plan a usability test](skills/usability-test-plan.md) | 8 | A prototype or build needs testing with users; "plan a usability test", "write test tasks", "test with assistive technology users". |
 | 5 | [Check the build against the design](skills/design-qa.md) | 8 | Something has been built; "QA this build", "does it match the design", "check for drift"; before release; on a schedule. |
+| 6 | [Plan research sessions with disabled and older participants](skills/accessible-research-sessions.md) | any | No disabled person has taken part in research, or a study must include people with access needs; "accessible research sessions", "recruit disabled users", "research with people who use screen readers", "access needs for participants", "older users in testing". |
+| 7 | [Plan an unmoderated usability test](skills/unmoderated-test-plan.md) | any | A round of usability tests must run without a moderator, such as ten sessions by Friday; "unmoderated usability test", "remote test without a moderator", "task wording for testers", "self-running usability test". |
+| 8 | [Turn usability sessions into rated findings](skills/usability-findings.md) | any | Usability sessions are done and the team needs to know what happened on each task and which problems matter most; "usability findings", "rate these usability issues", "severity ratings", "did they complete the task", "rainbow spreadsheet", "what do the test notes say". |
 
 ## Gate checklist: G8 Ship (QA and accessibility)
 
@@ -47,5 +50,6 @@ Not rewritten here, either because a consolidated skill covers most of it or bec
 - [inclusive-design-skills / contextual-help-design](https://github.com/Owl-Listener/inclusive-design-skills/blob/main/cognitive-accessibility/skills/contextual-help-design/SKILL.md): Design help systems and support patterns that work for people with cognitive disabilities. Use when designing help content, tooltips, onboarding, FAQs, support flows, documentation, or any context where users need guidan
 - [inclusive-design-skills / review](https://github.com/Owl-Listener/inclusive-design-skills/blob/main/cognitive-accessibility/skills/review/SKILL.md): Run a full cognitive accessibility review of a flow, screen, or interface. Chains: cognitive-load-assessment, plain-language-design, wayfinding-navigation, error-prevention-recovery, focus-attention-design, memory-load-r
 - [inclusive-design-skills / simplify](https://github.com/Owl-Listener/inclusive-design-skills/blob/main/cognitive-accessibility/skills/simplify/SKILL.md): Simplify content and interactions to reduce cognitive load. Chains: plain-language-design, cognitive-load-assessment, focus-attention-design. Use when given content, a flow, or an interface that needs to be made more acc
+- [ux-research-pack / uxr-usability-test-plan](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-test-plan/SKILL.md): Writes a moderated usability test plan with task scenarios, success set in advance, think-aloud prompts and an observer grid.
 
 Back to the [index](../README.md).

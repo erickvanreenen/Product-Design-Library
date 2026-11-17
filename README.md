@@ -2,7 +2,7 @@
 
 Browse it visually: download `dashboard.html` and open it in a browser.
 
-A consolidated, platform-independent set of product design skills for AI-assisted work. It takes the strongest parts of 297 skills from 10 open-source repositories and 46 posts and articles, rewrites them into 64 skills in one format, and arranges them by stage.
+A consolidated, platform-independent set of product design skills for AI-assisted work. It takes the strongest parts of 297 skills from 10 open-source repositories and 46 posts and articles, rewrites them into 90 skills in one format, and arranges them by stage. Twenty-six of the 90 come from an internal-use research pack; see Licence.
 
 Use it three ways:
 
@@ -54,8 +54,10 @@ Edit a skill file, then run `python3 tools/build_repo.py` and `python3 tools/che
 
 ## Status
 
-Version 1.1, 22 October 2026. 161 of 297 original skills feed the consolidated set; the rest are listed under each stage for depth. 37 links from the collection are still unread (see `sources/register.md`).
+Version 1.2, 17 November 2026. 161 of 297 original skills feed the consolidated set; the rest are listed under each stage for depth. 37 links from the collection are still unread (see `sources/register.md`).
 
 ## Licence
 
 MIT, see [LICENSE](LICENSE). The skills are rewritten from MIT-licensed repositories; their notices are in [NOTICES.md](NOTICES.md).
+
+Exception: the 26 skills whose Sources name `ux-research-pack` come from the UX Research with Claude Pack by 90n, which is licensed for internal use only. They are not MIT-licensed. Remove them before this repository is shared outside your organisation. The licence is in [licenses/ux-research-pack/LICENSE.md](licenses/ux-research-pack/LICENSE.md).
