@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2, 17 November 2026
+
+- Added 26 research, governance, QA and analysis skills from the UX Research with Claude Pack by 90n: recruiting, consent, data handling, participant panels, synthetic user checks, contextual inquiry, accessible sessions, AI feature studies, debriefs, diary studies, unmoderated tests, benchmarks, usability findings, surveys, thematic analysis, insight statements, evidence trace audit, opportunity tree, readout, action tracker, repository entries and tagging.
+- The pack is licensed for internal use only. Its skills are not MIT-licensed. NOTICES.md says so, and the licence is in `licenses/ux-research-pack/LICENSE.md`. Remove those skills before any public release.
+- Six pack skills the library already covers are linked in the stage READMEs, not copied.
+- Build: NOTICES.md lists only MIT repositories as MIT, and the repository table no longer says all repositories are MIT.
+
 ## 1.1, 22 October 2026
 
 - Added `playbooks/Erick_ninja_playbook.md`, the owner's own process with the library under every step, as one of the playbooks.

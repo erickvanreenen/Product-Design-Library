@@ -19,6 +19,7 @@ Needs a problem and some evidence. Without research, mark every opportunity as a
 | 3 | [Set design principles](skills/design-principles.md) | 2 | The same trade-offs keep being argued; a new product or major redesign starts; "what are our principles", "what is the vision". |
 | 4 | [Explore concepts in parallel](skills/explore-concepts.md) | 2 | A problem is framed and there is one idea on the table (or none); "give me options", "explore directions", "sketch some concepts". |
 | 5 | [Select a concept](skills/select-concept.md) | 2 | Concepts exist and a direction must be chosen; "which one do we go with", "help us decide". |
+| 6 | [Map opportunities and ideas as an opportunity solution tree](skills/opportunity-tree.md) | any | Research has produced many needs and the team is about to jump to the first idea; "opportunity solution tree", "which need should we work on", "map the opportunities", "compare ideas for this problem", "what do we test first". |
 
 ## Gate checklist: G2 Direction (Ideation)
 
@@ -36,5 +37,6 @@ Needs a problem and some evidence. Without research, mark every opportunity as a
 Not rewritten here, either because a consolidated skill covers most of it or because it is specialist. Use them directly when you need the depth.
 
 - [designer-skills / stakeholder-alignment](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/stakeholder-alignment/SKILL.md): Build alignment artifacts: responsibility matrices, decision rights, and communication plans. Use when unclear ownership stalls decisions. For persuading in the moment, use `design-negotiation` (designer-toolkit).
+- [ux-research-pack / uxr-assumption-map](https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-assumption-map/SKILL.md): Places each assumption by importance and evidence, and shows which risky unknowns to research first.
 
 Back to the [index](../README.md).

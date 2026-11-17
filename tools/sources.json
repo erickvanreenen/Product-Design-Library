@@ -6,7 +6,13 @@
    "context-pack",
    "stage-gate",
    "decision-log",
-   "ai-output-check"
+   "ai-output-check",
+   "consent-form",
+   "research-data-plan",
+   "evidence-trace-audit",
+   "research-action-tracker",
+   "research-repository-entry",
+   "tagging-taxonomy"
   ],
   "01-research": [
    "research-plan",
@@ -17,14 +23,29 @@
    "journey-map",
    "competitive-scan",
    "interaction-teardown",
-   "domain-glossary"
+   "domain-glossary",
+   "recruitment-brief",
+   "participant-screener",
+   "participant-incentives",
+   "participant-database",
+   "synthetic-user-check",
+   "contextual-inquiry",
+   "ai-feature-study",
+   "interview-debrief",
+   "diary-study",
+   "survey-design",
+   "survey-analysis",
+   "thematic-analysis",
+   "insight-statements",
+   "desk-research"
   ],
   "02-ideation": [
    "frame-problem",
    "assumptions-and-bets",
    "design-principles",
    "explore-concepts",
-   "select-concept"
+   "select-concept",
+   "opportunity-tree"
   ],
   "03-ux-design": [
    "platform-map",
@@ -69,14 +90,19 @@
    "cognitive-load-check",
    "compliance-check",
    "usability-test-plan",
-   "design-qa"
+   "design-qa",
+   "accessible-research-sessions",
+   "unmoderated-test-plan",
+   "usability-findings"
   ],
   "08-analysis": [
    "success-metrics",
    "read-analytics",
    "experiment-design",
    "ai-feature-evaluation",
-   "impact-report"
+   "impact-report",
+   "usability-benchmark",
+   "research-readout"
   ],
   "09-workflow-tooling": [
    "project-setup",
@@ -166,6 +192,14 @@
    "summary": "A catalogue of AI writing patterns and how to fix them.",
    "url": "https://github.com/blader/humanizer",
    "licence": "MIT"
+  },
+  "ux-research-pack": {
+   "owner": "polar-bear-org",
+   "author": "90n",
+   "year": "2025",
+   "summary": "UX research: planning, recruiting, consent, running, synthesising and sharing research. Internal use only, see NOTICES.md.",
+   "url": "https://github.com/polar-bear-org/claude-skills/tree/main/packs/ux-research-pack",
+   "licence": "LicenseRef-PolarBear-Internal-Use"
   }
  },
  "originals": [
@@ -3461,6 +3495,326 @@
    "used_by": [
     "06-design-critique/slop-check"
    ]
+  },
+  {
+   "key": "ux-research-pack/uxr-participant-screener",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-participant-screener",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-participant-screener/SKILL.md",
+   "desc": "A short screener that finds the people the study needs by asking about recent behaviour, with a hidden answer key that a person reviews.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-recruitment-brief",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-recruitment-brief",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-recruitment-brief/SKILL.md",
+   "desc": "A brief that states who to recruit in behaviour terms, who would waste a slot, which channels to use, and who owns the bookings.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-assumption-map",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-assumption-map",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-assumption-map/SKILL.md",
+   "desc": "Places each assumption by importance and evidence, and shows which risky unknowns to research first.",
+   "stage": "02-ideation",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-research-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-research-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-research-plan/SKILL.md",
+   "desc": "Writes a research plan with the decision it informs, questions, method, sample, timeline and what it will not answer.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-interview-guide",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-interview-guide",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-interview-guide/SKILL.md",
+   "desc": "Maps research questions to interview questions, with story openers, probes, a time budget and a leading-question check.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-usability-test-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-usability-test-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-test-plan/SKILL.md",
+   "desc": "Writes a moderated usability test plan with task scenarios, success set in advance, think-aloud prompts and an observer grid.",
+   "stage": "07-qa-accessibility",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-journey-map",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-journey-map",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-journey-map/SKILL.md",
+   "desc": "Maps stages, actions, thoughts, feelings and pain points in participants' words, with each cell tied to evidence.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-jtbd-statements",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-jtbd-statements",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-jtbd-statements/SKILL.md",
+   "desc": "Writes jobs to be done with situation, motivation and outcome, plus switching forces, each tied to quotes.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-consent-form",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-consent-form",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-consent-form/SKILL.md",
+   "desc": "A plain-language information sheet and a set of separate consent items, so that participants know exactly what they agree to.",
+   "stage": "00-governance",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-evidence-trace-audit",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-evidence-trace-audit",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-evidence-trace-audit/SKILL.md",
+   "desc": "An audit that lists each claim in a finished draft, links it to the evidence behind it, and flags what cannot be traced, with one fix per flag.",
+   "stage": "00-governance",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-action-tracker",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-action-tracker",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-action-tracker/SKILL.md",
+   "desc": "A tracker that records, for each recommendation, the owner's decision, the planned follow-up, and whether a change was confirmed.",
+   "stage": "00-governance",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-data-handling-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-data-handling-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-data-handling-plan/SKILL.md",
+   "desc": "A plan that lists each type of data a study collects, where it lives, who can see it, and when it is deleted.",
+   "stage": "00-governance",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-repository-entry",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-repository-entry",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-repository-entry/SKILL.md",
+   "desc": "Entries at four levels (experiment, fact, insight, recommendation), each linked to the level below, so that every conclusion can be traced to what was observed.",
+   "stage": "00-governance",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-tagging-taxonomy",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-tagging-taxonomy",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-tagging-taxonomy/SKILL.md",
+   "desc": "A short set of broad tags, each with a definition, with rules for adding tags, a named owner, and a check that people can find things with the labels.",
+   "stage": "00-governance",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-ai-feature-study",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-ai-feature-study",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-ai-feature-study/SKILL.md",
+   "desc": "A study that records what people expect from an AI feature and what they do when its output is wrong, incomplete or refused.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-contextual-inquiry",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-contextual-inquiry",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-contextual-inquiry/SKILL.md",
+   "desc": "A plan for watching people do their real work in their real setting, asking about it as it happens and checking each interpretation with the person.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-desk-research",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-desk-research",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-desk-research/SKILL.md",
+   "desc": "A table of claims from existing sources, each with its date and method, sorted into established and suggestive, with the open questions that only new research can answer.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-diary-study",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-diary-study",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-diary-study/SKILL.md",
+   "desc": "A plan for participants to log moments as they happen over a set period, designed so the logging is fair to ask and the pattern can be seen.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-insight-statements",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-insight-statements",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-insight-statements/SKILL.md",
+   "desc": "Insights that say what the evidence means, using one tension each, with the counts, quotes and confidence shown beside them.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-interview-debrief",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-interview-debrief",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-interview-debrief/SKILL.md",
+   "desc": "Notes from one session, written the same day, with verbatim quotes, observations and interpretations kept apart, and surprises recorded.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-participant-database",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-participant-database",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-participant-database/SKILL.md",
+   "desc": "A short plan for keeping people who agreed to be contacted again, with limits on how often each person is contacted and a clear way to opt out.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-incentive-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-incentive-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-incentive-plan/SKILL.md",
+   "desc": "A plan that sets out what each study type receives, how and when it is paid, and the rules for sessions that do not go to plan.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-survey-analysis",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-survey-analysis",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-survey-analysis/SKILL.md",
+   "desc": "A survey analysis that states who answered, shows distributions with their bases, codes the open text, and says what the data cannot show.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-survey-design",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-survey-design",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-survey-design/SKILL.md",
+   "desc": "A questionnaire built from the decision it serves, where every question has a planned use and asks one thing in neutral words.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-synthetic-user-check",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-synthetic-user-check",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-synthetic-user-check/SKILL.md",
+   "desc": "Tests each claim in synthetic user output against real evidence, and separates what may become a hypothesis from what must be rejected as a finding.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-thematic-analysis",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-thematic-analysis",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-thematic-analysis/SKILL.md",
+   "desc": "A coded analysis of several sessions, where each theme has a count of participants, verbatim quotes, and the counter-examples kept beside it.",
+   "stage": "01-research",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-opportunity-tree",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-opportunity-tree",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-opportunity-tree/SKILL.md",
+   "desc": "A tree that links one outcome to the unmet needs found in research, several ideas for one chosen need, and the smallest test for each idea.",
+   "stage": "02-ideation",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-accessible-sessions",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-accessible-sessions",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-accessible-sessions/SKILL.md",
+   "desc": "Designs recruitment, access, consent and session setup so that disabled and older people can take part as themselves, using their own technology and settings.",
+   "stage": "07-qa-accessibility",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-unmoderated-test-plan",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-unmoderated-test-plan",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-unmoderated-test-plan/SKILL.md",
+   "desc": "A plan for a usability test that runs without a moderator, where the task wording on screen has to carry the whole session.",
+   "stage": "07-qa-accessibility",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-usability-findings",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-usability-findings",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-findings/SKILL.md",
+   "desc": "A set of task results, a shared observation sheet, and a list of usability issues rated by severity, each with evidence from the sessions.",
+   "stage": "07-qa-accessibility",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-readout-deck",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-readout-deck",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-readout-deck/SKILL.md",
+   "desc": "A readout that opens with the decision asked, supports it with three to five insights and their evidence, and says what the study did not learn.",
+   "stage": "08-analysis",
+   "used_by": []
+  },
+  {
+   "key": "ux-research-pack/uxr-usability-benchmark",
+   "repo": "ux-research-pack",
+   "plugin": "ux-research-pack",
+   "name": "uxr-usability-benchmark",
+   "url": "https://github.com/polar-bear-org/claude-skills/blob/main/packs/ux-research-pack/skills/uxr-usability-benchmark/SKILL.md",
+   "desc": "A protocol that fixes the tasks and metrics before any data exists, so that each round can be compared with the last on the same terms.",
+   "stage": "08-analysis",
+   "used_by": []
   }
  ],
  "posts": [
