@@ -25,6 +25,7 @@ Always read `00-governance/README.md`. Its skills apply at every stage.
 | Accessibility, cognitive load, legal requirements, usability tests, checking a build | 07-qa-accessibility |
 | Metrics, analytics, experiments, AI quality over time, reporting impact | 08-analysis |
 | Project set-up, handoff, rationale, adding skills to this repository | 09-workflow-tooling |
+| A library or tool to draw on, and where to get it (links only) | resources/, by stage |
 
 `index.json` lists every skill with its trigger, inputs and output if you prefer to search.
 

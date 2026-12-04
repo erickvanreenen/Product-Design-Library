@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added `resources/`: where to get libraries and tools, by stage. Links only, no copied content. First entry: Recharts for data visualisation (04).
+
 ## 1.1, 22 October 2026
 
 - Added `playbooks/Erick_ninja_playbook.md`, the owner's own process with the library under every step, as one of the playbooks.

@@ -36,6 +36,7 @@ AGENTS.md               instructions for any AI using this repository
 playbooks/              Erick_ninja_playbook.md, run-brief.md (general line), run-one-stage.md
 00-... to 09-.../       one folder per stage: README.md (playbook) and skills/*.md
 references/             ux-laws.md, perception.md, ui-data/ (style, colour, type and UX tables)
+resources/              where to get libraries and tools, by stage (links only, no copied content)
 templates/              skill.md (the shared format) and work/ (hand-off files for a run)
 sources/                register.md (posts) and repos.md (repositories and the original-to-skill map)
 index.json              everything above in machine-readable form
